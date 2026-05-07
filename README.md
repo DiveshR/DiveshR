@@ -59,8 +59,8 @@
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_PROFILE
+- GitHub: https://github.com/DiveshR
+- LinkedIn: https://linkedin.com/in/divesh-kumar-b93792199
 
 ---
 
