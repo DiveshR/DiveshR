@@ -28,8 +28,8 @@
 
 **Tools & DevOps:**
 - Git & GitHub
-- Docker (basic)
-- AWS (basic services exploration)
+- Docker
+- AWS
 
 ---
 
