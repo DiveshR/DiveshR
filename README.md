@@ -1,16 +1,67 @@
-## Hi there 👋
+# 👋 Hi, I'm Divesh Kumar
 
-<!--
-**DiveshR/DiveshR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Backend Laravel Developer | 🧠 System Design Enthusiast  
+🚀 Building scalable backend systems, APIs, and SaaS platforms
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚙️ About Me
+
+- 🔧 Backend Developer specializing in **Laravel**
+- 🏗️ Passionate about **System Design & Scalable Architectures**
+- 🧩 Interested in multi-tenant SaaS, distributed systems, and clean architecture
+- 📦 Focused on building production-ready APIs and backend services
+- 🌱 Currently improving advanced system design & backend scalability patterns
+
+---
+
+## 🧠 Tech Stack
+
+**Backend:**
+- Laravel, PHP, REST APIs, WebSockets
+- MySQL, PostgreSQL, Redis
+
+**Architecture & Concepts:**
+- System Design (Scalability, Load Balancing, Caching, Queue Systems)
+- Multi-Tenant SaaS Architecture
+- Microservices basics
+
+**Tools & DevOps:**
+- Git & GitHub
+- Docker (basic)
+- AWS (basic services exploration)
+
+---
+
+## 🏗️ What I Build
+
+- SaaS applications with multi-tenant architecture
+- Scalable backend APIs
+- Real-time systems using WebSockets
+- Admin panels & enterprise backend systems
+
+---
+
+## 📌 Current Focus
+
+- Advanced System Design (real-world backend systems)
+- Laravel architecture patterns (Service, Repository, Action layers)
+- Scalable SaaS backend design
+- API performance optimization
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: https://linkedin.com/in/YOUR_PROFILE
+
+---
+
+⚡ "Think in systems, build for scale."
